@@ -1,0 +1,83 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f6f8;color:#17212b}
+.brand{font-size:26px;font-weight:800}
+.brand i{color:#f2b84b;font-style:normal}
+.muted{color:#71808c;font-size:12px}
+.small{font-size:12px}
+
+/* ---------- Login ---------- */
+.login-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;background:#101820}
+.login-card{background:#fff;border-radius:16px;padding:36px;width:340px}
+.login-card input{display:block;width:100%;padding:11px;margin:8px 0;border:1px solid #d7dfe4;border-radius:8px}
+.demo-box{margin-top:20px;background:#f7f9fa;border:1px solid #e2e7ea;border-radius:9px;padding:10px}
+.error{color:#b3261e;margin-top:8px}
+
+/* ---------- Layout ---------- */
+.side{position:fixed;inset:0 auto 0 0;width:235px;background:#101820;color:#d7dee4;padding:24px 15px}
+.nav button{display:block;width:100%;border:0;background:none;color:#aeb9c2;text-align:left;padding:12px;border-radius:8px;margin:4px 0;cursor:pointer;font-size:14px}
+.nav button.active,.nav button:hover{background:#202b35;color:#fff}
+.main{margin-left:235px;padding:28px;max-width:1500px}
+.page{display:none}
+.page.active{display:block}
+.top{display:flex;justify-content:space-between}
+
+/* ---------- Cards / panels ---------- */
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:20px 0}
+.card,.panel,.opp,.account{background:#fff;border:1px solid #dfe5e9;border-radius:13px;padding:16px}
+.metric{font-size:27px;font-weight:800;margin:7px 0}
+.grid,.twocol{display:grid;grid-template-columns:1.5fr .8fr;gap:16px}
+.twocol{margin-top:16px}
+.opp{margin:9px 0}
+.opphead{display:flex;justify-content:space-between;gap:20px}
+.opp h3{margin:0 0 5px;font-size:15px}
+.score{text-align:right;font-size:26px;font-weight:800}
+
+/* ---------- Badges ---------- */
+.badge{display:inline-block;border-radius:14px;padding:5px 8px;font-size:10px;font-weight:800;margin:3px 3px 0 0}
+.pursue{background:#e4f5ec;color:#176b49}
+.invest{background:#fff3d5;color:#866215}
+.ignore{background:#edf0f2;color:#67737c}
+.monitor{background:#e8eff8;color:#365d87}
+.signal{background:#eee8fb;color:#654c9a}
+
+/* ---------- Buttons / forms ---------- */
+.btn{padding:8px 11px;border:1px solid #d7dfe4;background:#fff;border-radius:8px;font-weight:700;font-size:12px;cursor:pointer}
+.primary{background:#101820;color:#fff}
+.gold{background:#f2b84b;border-color:#f2b84b}
+.wide{width:100%}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.filters input,.filters select,.form input,.form select,.form textarea{padding:9px;border:1px solid #d7dfe4;border-radius:8px;background:#fff}
+.filters input{min-width:260px}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form textarea{min-height:90px;grid-column:1/-1}
+.form-full{grid-column:1/-1}
+
+/* ---------- Misc content blocks ---------- */
+.reason{display:flex;justify-content:space-between;border-bottom:1px solid #e7ebee;padding:10px 0;font-size:12px}
+.req{background:#f7f9fa;border-radius:8px;padding:9px;margin:6px 0;font-size:12px}
+.actlog{border:1px solid #e2e7ea;border-radius:9px;padding:10px;margin-top:10px}
+.actlog input,.actlog textarea{width:100%;margin:4px 0;padding:7px;border:1px solid #d7dfe4;border-radius:6px}
+.next{background:#edf6fb;border-radius:10px;padding:13px;font-size:13px}
+.scorebox{text-align:center;border:1px solid #dfe5e9;border-radius:13px;padding:18px;background:#fff}
+.big{font-size:45px;font-weight:800}
+.timeline{border-left:3px solid #dfe5e9;padding-left:15px}
+.event{margin:0 0 15px}
+.event b{display:block}
+
+/* ---------- Pipeline board ---------- */
+.pipeline{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.stage{background:#edf0f2;border-radius:10px;padding:10px;min-height:250px}
+.stage h4{margin:4px 0 10px;font-size:11px;letter-spacing:.5px}
+.mini{background:#fff;border-radius:8px;padding:10px;margin:6px 0;font-size:11px;cursor:pointer}
+.mini:hover{box-shadow:0 2px 8px rgba(0,0,0,.08);transform:translateY(-1px)}
+
+.account{margin:9px 0}
+.toast{display:none;position:fixed;right:20px;bottom:20px;background:#101820;color:#fff;padding:12px 15px;border-radius:8px}
+
+@media(max-width:1000px){
+  .side{width:195px}
+  .main{margin-left:195px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .grid,.twocol{grid-template-columns:1fr}
+  .pipeline{grid-template-columns:1fr 1fr}
+}
